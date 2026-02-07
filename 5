@@ -1,0 +1,35 @@
+#Основні атрибути тексту
+#Fore.BLACK
+#Fore.RED
+#Fore.GREEN
+#Fore.YELLOW
+#Fore.BLUE
+#Fore.MAGENTA
+#Fore.CYAN
+#Fore.WHITE
+#Fore.RESET
+
+#Основні атрибути фону
+#Back.BLACK
+#Back.RED
+#Back.GREEN
+#Back.YELLOW
+#Back.BLUE
+#Back.MAGENTA
+#Back.CYAN
+#Back.WHITE
+#Back.RESET
+
+#Основні атрибути стилю тексту
+#Style.DIM
+#Style.NORMAL
+#Style.BRIGHT
+#Style.RESET_ALL
+
+from colorama import init, Fore, Back, Style
+
+init(autoreset=True)
+
+print(Fore.YELLOW + Style.BRIGHT + "Увага!")
+print(Back.RED + Fore.WHITE + "Помилка")
+print("Звичайний текст")
